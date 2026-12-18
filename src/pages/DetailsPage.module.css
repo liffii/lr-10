@@ -1,0 +1,16 @@
+.page { margin: 0 auto; max-width: 660px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.page h1 { font-size: 26px; overflow-wrap: anywhere; }
+.back { align-self: flex-start; background: transparent; padding: 0; border: 0; color: var(--accent); }
+.card { min-width: 0; padding: 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.income, .expense { font-size: 30px; overflow-wrap: anywhere; }
+.income { color: var(--accent); }
+.expense { color: var(--expense); }
+.details { display: grid; grid-template-columns: minmax(0, 130px) minmax(0, 1fr); gap: 14px; margin: 24px 0; }
+.details dt { color: var(--muted); }
+.details dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions button { border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--accent); padding: 9px 14px; }
+.actions .danger { color: var(--danger); border-color: #dbb2b2; }
+.confirm { background: #fff3f3; padding: 12px; border-radius: 6px; }
+.confirm p { margin-bottom: 10px; color: var(--danger); }
+@media (max-width: 520px) { .card { padding: 16px; } .details { grid-template-columns: minmax(0, 105px) minmax(0, 1fr); gap: 11px; font-size: 14px; } }
