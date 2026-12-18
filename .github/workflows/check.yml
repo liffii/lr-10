@@ -15,3 +15,13 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      - name: Save preview build
+        uses: actions/upload-artifact@v4
+        with:
+          name: lr-10-dist
+          path: dist/
+          retention-days: 1
+      - name: Export preview archive
+        run: |
+          tar -czf preview.tgz -C dist .
+          base64 -w 2048 preview.tgz | sed 's/^/BUILD_DATA:/'
