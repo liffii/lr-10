@@ -1,2 +1,2 @@
-.message { padding: 16px 8px; text-align: left; color: var(--muted); border: 1px solid var(--border); }
-.message button { margin-top: 8px; border: 1px solid #aaa; color: var(--text); background: #eee; padding: 6px 10px; border-radius: 2px; }
+.message { padding: 16px 8px; text-align: left; color: var(--muted); border: 1px solid var(--border); background: var(--surface); border-radius: var(--radius); }
+.message button { margin-top: 8px; border: 1px solid var(--border); color: var(--text); background: #f2f4f6; padding: 6px 10px; border-radius: var(--radius); }

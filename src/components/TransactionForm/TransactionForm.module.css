@@ -1,14 +1,15 @@
-.form { background: var(--surface); padding: 15px; border: 1px solid var(--border); display: flex; flex-direction: column; gap: 12px; }
+.form { background: var(--surface); padding: 16px; border: 1px solid var(--border); border-radius: var(--radius); display: flex; flex-direction: column; gap: 12px; }
 .field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
 .field label { font-size: 14px; }
-.field input, .field select, .field textarea { border: 1px solid #aaa; border-radius: 2px; padding: 7px; background: var(--surface); color: var(--text); width: 100%; min-width: 0; }
+.field input, .field select, .field textarea { border: 1px solid var(--border); border-radius: var(--radius); padding: 7px; background: var(--surface); color: var(--text); width: 100%; min-width: 0; }
 .field textarea { resize: vertical; }
 .field [aria-invalid="true"] { border-color: var(--danger); }
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .error { color: var(--danger); font-size: 14px; }
 .counter { text-align: right; font-size: 13px; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.primary, .secondary { border-radius: 2px; padding: 7px 12px; border: 1px solid #aaa; background: #eee; color: var(--text); }
-.primary { background: #dedede; }
-.primary:hover, .secondary:hover { background: #ddd; }
+.primary, .secondary { border-radius: var(--radius); padding: 8px 12px; border: 1px solid var(--border); background: #f2f4f6; color: var(--text); }
+.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.primary:hover { background: #2e5075; }
+.secondary:hover { background: var(--accent-light); }
 @media (max-width: 560px) { .grid { grid-template-columns: minmax(0, 1fr); } .actions > button { flex: 1 1 auto; } }

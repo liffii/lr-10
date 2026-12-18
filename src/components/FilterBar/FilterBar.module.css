@@ -1,11 +1,11 @@
-.panel { background: #f7f7f7; border: 1px solid var(--border); padding: 12px; display: flex; flex-direction: column; gap: 6px; align-self: start; min-width: 0; }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; display: flex; flex-direction: column; gap: 6px; align-self: start; min-width: 0; }
 .panel h2 { font-size: 18px; margin-bottom: 3px; }
 .panel label, .range legend { font-size: 14px; margin-top: 4px; }
-.panel input, .panel select { width: 100%; min-width: 0; padding: 6px; border: 1px solid #aaa; border-radius: 2px; background: var(--surface); color: var(--text); }
+.panel input, .panel select { width: 100%; min-width: 0; padding: 6px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text); }
 .range { border: 0; padding: 0; margin: 5px 0 0; min-width: 0; display: flex; gap: 6px; }
 .range label { flex: 1; min-width: 0; font-size: 14px; }
 .range input { margin-top: 4px; }
-.reset { border: 1px solid #aaa; border-radius: 2px; padding: 6px; background: #eee; color: var(--text); margin-top: 6px; }
-.reset:hover { background: #ddd; }
+.reset { border: 1px solid var(--border); border-radius: var(--radius); padding: 6px; background: #f2f4f6; color: var(--text); margin-top: 6px; }
+.reset:hover { background: var(--accent-light); }
 .error { color: var(--danger); font-size: 14px; }
 .panel [aria-invalid="true"] { border-color: var(--danger); }

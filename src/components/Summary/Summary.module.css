@@ -1,7 +1,8 @@
-.summary { display: flex; flex-wrap: wrap; border: 1px solid var(--border); }
-.card { flex: 1 1 180px; min-width: 0; padding: 11px 14px; border-right: 1px solid var(--border); background: #f7f7f7; }
+.summary { display: flex; flex-wrap: wrap; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.card { flex: 1 1 180px; min-width: 0; padding: 13px 15px; border-right: 1px solid var(--border); background: var(--surface); }
+.card:first-child { background: var(--accent-light); }
 .card:last-child { border-right: 0; }
-.card h2 { font-size: 14px; color: var(--text); font-weight: normal; margin-bottom: 4px; }
+.card h2 { font-size: 14px; color: var(--muted); font-weight: normal; margin-bottom: 4px; }
 .card strong { font-size: 21px; overflow-wrap: anywhere; }
 .income { color: var(--positive); }
 .expense { color: var(--expense); }
