@@ -1,10 +1,12 @@
-.summary { display: flex; flex-wrap: wrap; gap: 12px; }
-.card { flex: 1 1 185px; min-width: 0; padding: 20px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow); }
-.card h2 { font-size: 14px; color: var(--muted); font-weight: 500; margin-bottom: 9px; }
-.card strong { font-size: clamp(20px, 2.6vw, 29px); overflow-wrap: anywhere; }
-.income { color: var(--accent); }
+.summary { display: flex; flex-wrap: wrap; border: 1px solid var(--border); }
+.card { flex: 1 1 180px; min-width: 0; padding: 11px 14px; border-right: 1px solid var(--border); background: #f7f7f7; }
+.card:last-child { border-right: 0; }
+.card h2 { font-size: 14px; color: var(--text); font-weight: normal; margin-bottom: 4px; }
+.card strong { font-size: 21px; overflow-wrap: anywhere; }
+.income { color: var(--positive); }
 .expense { color: var(--expense); }
-@media (max-width: 520px) {
-  .card { flex-basis: 130px; padding: 14px; }
-  .card:first-child { flex-basis: 100%; }
+@media (max-width: 580px) {
+  .summary { flex-direction: column; }
+  .card { flex: 1 1 auto; border-right: 0; border-bottom: 1px solid var(--border); }
+  .card:last-child { border-bottom: 0; }
 }

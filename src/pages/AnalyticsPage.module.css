@@ -1,13 +1,13 @@
-.page { display: flex; flex-direction: column; gap: 20px; }
-.heading h1 { font-size: 28px; }
-.heading p { margin-top: 6px; color: var(--muted); }
-.columns { display: flex; flex-wrap: wrap; gap: 16px; }
-.panel { flex: 1 1 330px; min-width: 0; padding: 20px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
-.panel h2 { font-size: 19px; margin-bottom: 18px; }
-.rows { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 19px; }
+.page { display: flex; flex-direction: column; gap: 16px; }
+.heading h1 { font-size: 24px; }
+.heading p { margin-top: 4px; color: var(--muted); }
+.columns { display: flex; flex-wrap: wrap; gap: 14px; }
+.panel { flex: 1 1 330px; min-width: 0; padding: 14px; background: var(--surface); border: 1px solid var(--border); }
+.panel h2 { font-size: 18px; margin-bottom: 12px; }
+.rows { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
 .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 5px; font-size: 14px; overflow-wrap: anywhere; }
-.track { background: #edf0ed; height: 9px; border-radius: 6px; overflow: hidden; margin-top: 7px; }
-.track div { height: 100%; border-radius: 6px; }
-.income { background: #4a9576; }
-.expense { background: #b16a69; }
+.track { background: #eee; height: 7px; overflow: hidden; margin-top: 4px; }
+.track div { height: 100%; }
+.income { background: #6b886d; }
+.expense { background: #a97373; }
 .empty { color: var(--muted); }
