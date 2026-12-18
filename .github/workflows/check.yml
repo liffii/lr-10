@@ -18,7 +18,7 @@ jobs:
       - name: Save preview build
         uses: actions/upload-artifact@v4
         with:
-          name: lr-10-dist
+          name: lr-10-offline
           path: dist/
           retention-days: 1
       - name: Export preview archive
