@@ -5,6 +5,12 @@ import styles from './TransactionCard.module.css';
 export default function TransactionCard({ item, from, filterState }) {
   return (
     <article className={styles.card}>
+      <img className={styles.icon} src={item.image || '/placeholder.svg'} alt=""
+        onError={event => {
+          if (event.currentTarget.getAttribute('src') !== '/placeholder.svg') {
+            event.currentTarget.src = '/placeholder.svg';
+          }
+        }} />
       <div className={styles.info}>
         <h3><Link to={'/transaction/' + item.id} state={{ from, filterState }}>{item.title}</Link></h3>
         <p>{item.category} · {formatDate(item.date)}</p>
