@@ -1,0 +1,18 @@
+.dashboard { display: grid; grid-template-columns: minmax(0, 262px) minmax(0, 1fr); grid-template-areas: "heading heading" "summary summary" "filters list"; gap: 20px; align-items: start; }
+.heading { grid-area: heading; display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+.heading h1 { font-size: 28px; }
+.add { background: var(--accent); color: white; text-decoration: none; border-radius: 6px; padding: 10px 15px; font-weight: 500; }
+.add:hover { background: #20553f; }
+.summary { grid-area: summary; min-width: 0; }
+.summary > p { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+.filters { grid-area: filters; min-width: 0; }
+.list { grid-area: list; min-width: 0; }
+.listHeading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.listHeading h2 { font-size: 19px; }
+.listHeading span { color: var(--muted); }
+.cards { display: flex; flex-direction: column; gap: 10px; }
+@media (max-width: 760px) {
+  .dashboard { grid-template-columns: minmax(0, 1fr); grid-template-areas: "heading" "summary" "filters" "list"; gap: 16px; }
+  .heading h1 { font-size: 24px; }
+  .add { font-size: 14px; }
+}

@@ -1,0 +1,14 @@
+.card { padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; box-shadow: var(--shadow); }
+.info { min-width: 0; flex: 1 1 170px; }
+.info h3 { font-size: 16px; margin-bottom: 6px; overflow-wrap: anywhere; }
+.info h3 a { color: var(--text); text-decoration: none; }
+.info h3 a:hover { color: var(--accent); text-decoration: underline; }
+.info p { font-size: 13px; color: var(--muted); }
+.right { margin-left: auto; display: flex; align-items: flex-end; flex-direction: column; gap: 5px; min-width: 0; max-width: 100%; }
+.right strong { overflow-wrap: anywhere; text-align: right; }
+.income { color: var(--accent); }
+.expense { color: var(--expense); }
+.planned, .completed { font-size: 12px; border-radius: 4px; padding: 3px 6px; }
+.completed { background: var(--accent-light); color: var(--accent); }
+.planned { color: #80611c; background: #f7eed4; }
+@media (max-width: 520px) { .card { padding: 13px; } .info { flex-basis: 100px; } }
