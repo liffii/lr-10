@@ -52,9 +52,13 @@ export function FinanceProvider({ children }) {
     setTransactions(previous => previous.filter(item => item.id !== id));
   }
 
+  function clearTransactions() {
+    setTransactions([]);
+  }
+
   return (
     <FinanceContext.Provider value={{
-      transactions, addTransaction, updateTransaction, deleteTransaction
+      transactions, addTransaction, updateTransaction, deleteTransaction, clearTransactions
     }}>
       {children}
     </FinanceContext.Provider>

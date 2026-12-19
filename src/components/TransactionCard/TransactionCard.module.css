@@ -1,17 +1,13 @@
-.card { padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; box-shadow: var(--shadow); }
-.info { min-width: 0; flex: 1 1 170px; }
-.info h3 { font-size: 16px; margin-bottom: 6px; overflow-wrap: anywhere; }
-.info h3 a { color: var(--text); text-decoration: none; }
-.info h3 a:hover { color: var(--accent); text-decoration: underline; }
-.info p { font-size: 13px; color: var(--muted); }
-.right { margin-left: auto; display: flex; align-items: flex-end; flex-direction: column; gap: 5px; min-width: 0; max-width: 100%; }
+.card { padding: 10px 6px; background: var(--surface); border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+.info { min-width: 0; flex: 1 1 150px; }
+.info h3 { font-size: 16px; margin-bottom: 3px; overflow-wrap: anywhere; }
+.info p { font-size: 14px; color: var(--muted); }
+.right { margin-left: auto; display: flex; align-items: flex-end; flex-direction: column; gap: 3px; min-width: 0; max-width: 100%; }
 .right strong { overflow-wrap: anywhere; text-align: right; }
-.income { color: var(--accent); }
+.income { color: var(--positive); }
 .expense { color: var(--expense); }
-.planned, .completed { font-size: 12px; border-radius: 4px; padding: 3px 6px; }
-.completed { background: var(--accent-light); color: var(--accent); }
-.planned { color: #80611c; background: #f7eed4; }
-@media (max-width: 520px) { .card { padding: 13px; } .info { flex-basis: 100px; } }
-
-.icon { flex: 0 0 34px; width: 34px; height: 34px; }
-@media (max-width: 375px) { .icon { flex-basis: 27px; width: 27px; height: 27px; } }
+.planned, .completed { font-size: 13px; color: var(--muted); }
+.icon { flex: 0 0 24px; width: 24px; height: 24px; }
+@media (max-width: 520px) {
+  .info { flex-basis: 110px; }
+}

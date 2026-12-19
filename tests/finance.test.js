@@ -48,3 +48,10 @@ test('abort controller cancels a stale request', async () => {
   await assert.rejects(promise, { name: 'AbortError' });
   assert.deepEqual((await searchTransactions(initialTransactions, 'аптека')).map(item => item.id), ['7']);
 });
+
+
+test('empty history has zero totals and no search results', async () => {
+  assert.deepEqual(calculateTotals([]), { income: 0, expense: 0, balance: 0 });
+  assert.deepEqual(calculateCategories([], 'expense'), []);
+  assert.deepEqual(await searchTransactions([], ''), []);
+});
