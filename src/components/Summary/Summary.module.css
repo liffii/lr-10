@@ -1,0 +1,10 @@
+.summary { display: flex; flex-wrap: wrap; gap: 12px; }
+.card { flex: 1 1 185px; min-width: 0; padding: 20px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow); }
+.card h2 { font-size: 14px; color: var(--muted); font-weight: 500; margin-bottom: 9px; }
+.card strong { font-size: clamp(20px, 2.6vw, 29px); overflow-wrap: anywhere; }
+.income { color: var(--accent); }
+.expense { color: var(--expense); }
+@media (max-width: 520px) {
+  .card { flex-basis: 130px; padding: 14px; }
+  .card:first-child { flex-basis: 100%; }
+}
