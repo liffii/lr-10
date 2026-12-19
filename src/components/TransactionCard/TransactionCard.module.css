@@ -12,3 +12,6 @@
 .completed { background: var(--accent-light); color: var(--accent); }
 .planned { color: #80611c; background: #f7eed4; }
 @media (max-width: 520px) { .card { padding: 13px; } .info { flex-basis: 100px; } }
+
+.icon { flex: 0 0 34px; width: 34px; height: 34px; }
+@media (max-width: 375px) { .icon { flex-basis: 27px; width: 27px; height: 27px; } }

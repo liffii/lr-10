@@ -1,4 +1,4 @@
-import { categories } from '../api/seed';
+import { categories } from '../api/seed.js';
 
 export const NOTE_LIMIT = 180;
 
