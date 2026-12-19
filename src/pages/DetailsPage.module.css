@@ -1,7 +1,7 @@
 .page { max-width: 620px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .page h1 { font-size: 24px; overflow-wrap: anywhere; }
 .back { align-self: flex-start; background: transparent; padding: 0; border: 0; text-decoration: underline; color: var(--accent); }
-.card { min-width: 0; padding: 15px; background: var(--surface); border: 1px solid var(--border); }
+.card { min-width: 0; padding: 15px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
 .income, .expense { font-size: 24px; overflow-wrap: anywhere; }
 .income { color: var(--positive); }
 .expense { color: var(--expense); }
@@ -9,7 +9,7 @@
 .details dt { color: var(--muted); }
 .details dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.actions button { border: 1px solid #aaa; border-radius: 2px; background: #eee; color: var(--text); padding: 7px 10px; }
+.actions button { border: 1px solid var(--border); border-radius: var(--radius); background: #f2f4f6; color: var(--text); padding: 7px 10px; }
 .actions .danger { color: var(--danger); }
 .confirm { padding: 10px; border: 1px solid var(--border); }
 .confirm p { margin-bottom: 8px; color: var(--danger); }

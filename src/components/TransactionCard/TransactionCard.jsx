@@ -3,11 +3,16 @@ import { money, formatDate, statusLabels } from '../../utils/formatters';
 import styles from './TransactionCard.module.css';
 
 export default function TransactionCard({ item, from, filterState }) {
+  const fallbackImage = item.type === 'income' ? '/income-marker.svg' : '/expense-marker.svg';
+
   return (
     <article className={styles.card}>
-      <img className={styles.icon} src={item.image || '/placeholder.svg'} alt=""
+      <img className={item.image ? styles.image : styles.marker} src={item.image || fallbackImage} alt=""
         onError={event => {
-          if (event.currentTarget.getAttribute('src') !== '/placeholder.svg') {
+          const src = event.currentTarget.getAttribute('src');
+          if (src !== fallbackImage && src !== '/placeholder.svg') {
+            event.currentTarget.src = fallbackImage;
+          } else if (src === fallbackImage) {
             event.currentTarget.src = '/placeholder.svg';
           }
         }} />
